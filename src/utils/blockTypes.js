@@ -1,0 +1,58 @@
+export const BLOCK = {
+  AIR: 0,
+  BEDROCK: 1,
+  STONE: 2,
+  GRAVEL: 3,
+  COAL_ORE: 4,
+  IRON_ORE: 5,
+  DIAMOND_ORE: 6,
+  DIRT: 7,
+  SAND: 8,
+  GRASS: 9,
+  WATER: 10,
+  WOOD: 11,
+  LEAVES: 12,
+  SNOW: 13,
+  ICE: 14,
+  LAVA: 15,
+};
+
+export const BLOCK_COLORS = {
+  [BLOCK.AIR]:         [0, 0, 0, 0],
+  [BLOCK.BEDROCK]:     [25, 25, 25, 255],
+  [BLOCK.STONE]:       [120, 120, 120, 255],
+  [BLOCK.GRAVEL]:      [150, 140, 130, 255],
+  [BLOCK.COAL_ORE]:    [80, 80, 80, 255],
+  [BLOCK.IRON_ORE]:    [180, 140, 100, 255],
+  [BLOCK.DIAMOND_ORE]: [50, 210, 210, 255],
+  [BLOCK.DIRT]:        [121, 85, 58, 255],
+  [BLOCK.SAND]:        [210, 196, 140, 255],
+  [BLOCK.GRASS]:       [70, 150, 50, 255],
+  [BLOCK.WATER]:       [30, 100, 200, 160],
+  [BLOCK.WOOD]:        [115, 85, 50, 255],
+  [BLOCK.LEAVES]:      [40, 110, 35, 180],
+  [BLOCK.SNOW]:        [240, 245, 255, 255],
+  [BLOCK.ICE]:         [130, 180, 220, 200],
+  [BLOCK.LAVA]:        [220, 80, 20, 255],
+};
+
+export const BLOCK_NAMES = {
+  [BLOCK.AIR]:         'Воздух',
+  [BLOCK.BEDROCK]:     'Бедрок',
+  [BLOCK.STONE]:       'Камень',
+  [BLOCK.GRAVEL]:      'Гравий',
+  [BLOCK.COAL_ORE]:    'Угольная руда',
+  [BLOCK.IRON_ORE]:    'Железная руда',
+  [BLOCK.DIAMOND_ORE]: 'Алмазная руда',
+  [BLOCK.DIRT]:        'Земля',
+  [BLOCK.SAND]:        'Песок',
+  [BLOCK.GRASS]:       'Трава',
+  [BLOCK.WATER]:       'Вода',
+  [BLOCK.WOOD]:        'Дерево',
+  [BLOCK.LEAVES]:      'Листья',
+  [BLOCK.SNOW]:        'Снег',
+  [BLOCK.ICE]:         'Лёд',
+  [BLOCK.LAVA]:        'Лава',
+};
+
+export const VISIBLE_BLOCKS = Object.values(BLOCK).filter(b => b !== BLOCK.AIR);
